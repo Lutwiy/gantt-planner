@@ -1,0 +1,1775 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="Gantt Planner">
+<title>Platform roadmap H1 2027</title>
+<!-- Gantt Planner report. The plan is the JSON block below. Open this file in Gantt Planner to edit it, or run "node cli.js extract <file>". -->
+<script type="application/json" id="gantt-plan">
+{
+  "version": 1,
+  "title": "Platform roadmap H1 2027",
+  "description": "Sample plan. Goals use sprint numbers instead of dates; the build step turns them into dates.\nDocs: https://example.com/roadmap",
+  "sprint": {
+    "start": "2027-01-04",
+    "lengthWeeks": 2,
+    "count": 12,
+    "firstNumber": 1,
+    "namePrefix": "Sprint"
+  },
+  "sprintNotes": {},
+  "updated": "2026-12-01T13:14:24.152Z",
+  "markers": [
+    {
+      "id": "m-y77uoo",
+      "title": "Release 1.0",
+      "color": "#16a34a",
+      "start": "2027-03-01",
+      "visible": true
+    },
+    {
+      "id": "m-og6kvg",
+      "title": "Spring holidays",
+      "color": "#f59e0b",
+      "start": "2027-05-01",
+      "end": "2027-05-09",
+      "visible": true
+    }
+  ],
+  "goals": [
+    {
+      "id": "g-auth",
+      "title": "Single sign-on for all tools",
+      "status": "in-progress",
+      "start": "2027-01-04",
+      "end": "2027-02-28",
+      "color": "#4f7cff",
+      "owner": "Identity team",
+      "description": "Replace per-tool logins with one company sign-on.",
+      "epics": [
+        {
+          "id": "e-auth-gw",
+          "title": "Gateway login flow",
+          "status": "done",
+          "start": "2027-01-04",
+          "end": "2027-01-31",
+          "description": "",
+          "tasks": [
+            {
+              "id": "t-8bsa3s",
+              "title": "Login and logout endpoints",
+              "status": "done",
+              "start": "2027-01-04",
+              "end": "2027-01-17",
+              "assignee": "Alex",
+              "estimate": "5d"
+            },
+            {
+              "id": "t-p05e1w",
+              "title": "Session refresh",
+              "status": "done",
+              "start": "2027-01-18",
+              "end": "2027-01-31",
+              "assignee": "Alex",
+              "estimate": "3d"
+            }
+          ]
+        },
+        {
+          "id": "e-auth-roles",
+          "title": "Role mapping",
+          "status": "in-progress",
+          "start": "2027-02-01",
+          "end": "2027-02-28",
+          "description": "",
+          "tasks": [
+            {
+              "id": "t-e05fzb",
+              "title": "Map groups to roles",
+              "status": "in-progress",
+              "start": "2027-02-01",
+              "end": "2027-02-28",
+              "assignee": "Sam"
+            },
+            {
+              "id": "t-jv38ju",
+              "title": "Admin screen for role overrides",
+              "status": "todo",
+              "notes": "Needs a design first"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-search",
+      "title": "Search v2",
+      "status": "planned",
+      "start": "2027-02-01",
+      "end": "2027-04-11",
+      "color": "#16a34a",
+      "description": "Semantic search across all records.",
+      "epics": [
+        {
+          "id": "e-search-index",
+          "title": "Vector index",
+          "status": "planned",
+          "start": "2027-02-01",
+          "end": "2027-03-14",
+          "description": "",
+          "tasks": [
+            {
+              "id": "t-qvon5p",
+              "title": "Pick an embedding model",
+              "status": "todo"
+            },
+            {
+              "id": "t-8qflel",
+              "title": "Backfill job",
+              "status": "todo"
+            },
+            {
+              "id": "t-56ht9w",
+              "title": "Reindex on update",
+              "status": "todo"
+            }
+          ]
+        },
+        {
+          "id": "e-search-ui",
+          "title": "Search screen",
+          "status": "planned",
+          "start": "2027-03-15",
+          "end": "2027-04-11",
+          "description": "",
+          "tasks": [
+            {
+              "id": "t-y7nyhu",
+              "title": "Result list with filters",
+              "status": "todo"
+            },
+            {
+              "id": "t-i0dgfk",
+              "title": "Highlighting",
+              "status": "todo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-obs",
+      "title": "Observability",
+      "status": "at-risk",
+      "start": "2027-01-18",
+      "end": "2027-03-14",
+      "color": "#f59e0b",
+      "description": "Dashboards and alerts for every service. At risk: waiting for the monitoring budget.",
+      "epics": [
+        {
+          "id": "e-obs-logs",
+          "title": "Structured logs",
+          "status": "in-progress",
+          "start": "2027-01-18",
+          "end": "2027-02-14",
+          "description": "",
+          "tasks": [
+            {
+              "id": "t-ga3dxh",
+              "title": "Log schema",
+              "status": "done"
+            },
+            {
+              "id": "t-t9zwtv",
+              "title": "Ship logs from all services",
+              "status": "todo"
+            }
+          ]
+        },
+        {
+          "id": "e-obs-alerts",
+          "title": "Alerts",
+          "status": "planned",
+          "start": "2027-02-15",
+          "end": "2027-03-14",
+          "description": "",
+          "tasks": [
+            {
+              "id": "t-5fg4u0",
+              "title": "Error-rate alerts",
+              "status": "todo"
+            },
+            {
+              "id": "t-a3uqem",
+              "title": "On-call rota",
+              "status": "todo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-mobile",
+      "title": "Mobile app beta",
+      "status": "planned",
+      "start": "2027-03-29",
+      "end": "2027-06-20",
+      "color": "#db2777",
+      "description": "",
+      "epics": [
+        {
+          "id": "e-mobile-core",
+          "title": "Core screens",
+          "status": "planned",
+          "start": "2027-03-29",
+          "end": "2027-05-09",
+          "description": "",
+          "tasks": []
+        },
+        {
+          "id": "e-mobile-beta",
+          "title": "Beta with 50 users",
+          "status": "planned",
+          "start": "2027-05-10",
+          "end": "2027-06-20",
+          "description": "",
+          "tasks": []
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root {
+  --bg: #f5f6f8;
+  --panel: #ffffff;
+  --text: #1c2230;
+  --muted: #6b7280;
+  --line: #e2e5ea;
+  --line-week: #eef0f3;
+  --line-sprint: #cdd3dc;
+  --line-day: rgba(15, 23, 42, .035);
+  --alt: rgba(15, 23, 42, .025);
+  --hover: rgba(15, 23, 42, .035);
+  --accent: #3b6cf6;
+  --sel: rgba(59, 108, 246, .10);
+  --today: #ef4444;
+  --danger: #dc2626;
+  --warn: #b45309;
+  --ok: #15803d;
+  --input: #ffffff;
+  --label-w: 300px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f131a;
+    --panel: #171c25;
+    --text: #e6e9ef;
+    --muted: #9aa3b2;
+    --line: #2a313d;
+    --line-week: #1f2530;
+    --line-sprint: #3a4250;
+    --line-day: rgba(255, 255, 255, .03);
+    --alt: rgba(255, 255, 255, .025);
+    --hover: rgba(255, 255, 255, .04);
+    --accent: #6b93ff;
+    --sel: rgba(107, 147, 255, .16);
+    --today: #f87171;
+    --danger: #f87171;
+    --warn: #fbbf24;
+    --ok: #4ade80;
+    --input: #10151d;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+
+.g-scroll { position: absolute; inset: 0; overflow: auto; }
+.g-inner { position: relative; width: max-content; min-width: 100%; }
+.g-head { position: sticky; top: 0; z-index: 6; display: flex; background: var(--panel); border-bottom: 1px solid var(--line); }
+.g-corner {
+  position: sticky; left: 0; z-index: 7; flex: none; width: var(--label-w);
+  display: flex; align-items: flex-end; padding: 0 12px 6px;
+  background: var(--panel); border-right: 1px solid var(--line);
+  color: var(--muted); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em;
+}
+.g-head-track { position: relative; flex: none; height: 52px; }
+.g-sprint-row, .g-week-row { position: relative; }
+.g-sprint-row { height: 30px; }
+.g-week-row { height: 22px; border-top: 1px solid var(--line); }
+.g-sprint-cell, .g-week-cell { position: absolute; top: 0; bottom: 0; overflow: hidden; white-space: nowrap; }
+.g-sprint-cell { border-left: 1px solid var(--line-sprint); padding: 7px 8px; font-size: 12px; }
+.g-sprint-cell b { font-weight: 600; margin-right: 6px; }
+.g-sprint-cell span { color: var(--muted); font-size: 11px; }
+.g-week-cell { border-left: 1px solid var(--line-week); padding: 4px 6px; font-size: 10.5px; color: var(--muted); }
+
+.g-body { position: relative; min-height: 120px; }
+.g-grid {
+  position: absolute; top: 0; bottom: 0; left: var(--label-w); pointer-events: none;
+  background-image: linear-gradient(to right, var(--line-week) 1px, transparent 1px);
+}
+.g-grid-sprint { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--line-sprint); }
+.g-grid-sprint.alt { background: var(--alt); }
+.g-today { position: absolute; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: var(--today); opacity: .75; z-index: 1; }
+
+.g-row { position: relative; display: flex; height: 40px; border-bottom: 1px solid var(--line-week); }
+.g-row-epic { height: 32px; }
+.g-label {
+  position: sticky; left: 0; z-index: 3; flex: none; width: var(--label-w);
+  display: flex; align-items: center; gap: 7px; padding: 0 10px 0 6px;
+  background: var(--panel); border-right: 1px solid var(--line);
+  cursor: pointer; font-size: 13px; user-select: none;
+}
+.g-row-epic .g-label { padding-left: 33px; font-size: 12.5px; }
+.g-row:hover .g-label { background: linear-gradient(var(--hover), var(--hover)) var(--panel); }
+.g-row.selected .g-label { background: linear-gradient(var(--sel), var(--sel)) var(--panel); box-shadow: inset 3px 0 0 var(--accent); }
+.g-caret {
+  flex: none; width: 20px; height: 20px; padding: 0; border: 0; border-radius: 4px;
+  background: none; color: var(--muted); font-size: 12px; cursor: pointer; transition: transform .15s;
+}
+.g-caret:hover { background: var(--line); }
+.g-caret.open { transform: rotate(90deg); }
+.g-caret:disabled { opacity: .2; cursor: default; background: none; }
+.g-dot { flex: none; width: 10px; height: 10px; border-radius: 3px; background: var(--c); }
+.g-row-epic .g-dot { width: 8px; height: 8px; border-radius: 50%; opacity: .75; }
+.g-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.g-row-goal .g-title { font-weight: 600; }
+.g-meta { flex: none; color: var(--muted); font-size: 11px; }
+.g-track { position: relative; flex: none; overflow: hidden; }
+
+.g-bar {
+  position: absolute; top: 8px; bottom: 8px; display: flex; align-items: center; overflow: hidden;
+  border: 1px solid var(--c); border-radius: 6px;
+  background: color-mix(in srgb, var(--c) 18%, var(--panel));
+  color: var(--text); cursor: pointer;
+}
+.g-bar-epic {
+  top: 6px; bottom: 6px; border-radius: 5px;
+  border-color: color-mix(in srgb, var(--c) 60%, var(--panel));
+  background: color-mix(in srgb, var(--c) 9%, var(--panel));
+}
+.g-fill { position: absolute; top: 0; bottom: 0; left: 0; background: color-mix(in srgb, var(--c) 38%, transparent); }
+.g-bar-epic .g-fill { background: color-mix(in srgb, var(--c) 24%, transparent); }
+.g-bar-text { position: relative; padding: 0 8px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; font-weight: 500; }
+.g-bar.st-done .g-bar-text::before { content: '✓ '; }
+.g-bar.st-at-risk { border-color: var(--danger); box-shadow: inset 0 0 0 1px var(--danger); }
+.g-bar.g-short { border-style: dashed; }
+.g-bar.selected { outline: 2px solid var(--accent); outline-offset: 1px; }
+.g-editable .g-bar { cursor: grab; touch-action: none; }
+.g-bar.dragging { cursor: grabbing; z-index: 4; box-shadow: 0 6px 18px rgba(0, 0, 0, .2); }
+.g-h { position: absolute; top: 0; bottom: 0; width: 8px; z-index: 2; cursor: ew-resize; }
+.g-h-l { left: 0; }
+.g-h-r { right: 0; }
+.g-bar:hover .g-h { background: color-mix(in srgb, var(--c) 45%, transparent); }
+.g-drag-tip {
+  position: fixed; z-index: 1000; pointer-events: none; white-space: nowrap;
+  padding: 4px 8px; border-radius: 4px; background: #111827; color: #fff; font: 12px system-ui, sans-serif;
+}
+.g-label.dragging { opacity: .45; }
+.g-label.drop-before { box-shadow: inset 0 3px 0 var(--accent); }
+.g-label.drop-after { box-shadow: inset 0 -3px 0 var(--accent); }
+.g-label.drop-inside { background: linear-gradient(var(--sel), var(--sel)) var(--panel); box-shadow: inset 0 0 0 2px var(--accent); }
+.g-empty { position: sticky; left: 0; width: max-content; padding: 32px 16px; color: var(--muted); }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px; height: 28px; padding: 0 10px;
+  border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--text);
+  font: inherit; font-size: 12.5px; white-space: nowrap; cursor: pointer;
+}
+.btn:hover { border-color: var(--line-sprint); background: var(--bg); }
+.btn:disabled { opacity: .4; cursor: default; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.small { height: 24px; padding: 0 8px; font-size: 12px; }
+.btn.icon { width: 28px; padding: 0; }
+.btn.small.icon { width: 24px; }
+.btn.danger { color: var(--danger); }
+.btn.on { border-color: var(--accent); background: var(--sel); color: var(--accent); }
+.link { border: 0; background: none; padding: 0; color: var(--accent); font: inherit; cursor: pointer; text-align: left; }
+.link:hover { text-decoration: underline; }
+.badge {
+  display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 11px; font-weight: 600; white-space: nowrap;
+  background: color-mix(in srgb, var(--b) 14%, transparent); color: var(--b);
+}
+.st-planned, .st-todo { --b: var(--muted); }
+.st-in-progress { --b: var(--accent); }
+.st-done { --b: var(--ok); }
+.st-at-risk { --b: var(--danger); }
+.prow { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+.progress { flex: 1; height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.progress > i { display: block; height: 100%; background: var(--c, var(--accent)); }
+.muted { color: var(--muted); }
+.grow { flex: 1; }
+
+.g-row-task { height: 28px; }
+.g-row-task .g-label { padding-left: 58px; font-size: 12px; color: var(--muted); }
+.g-row-epic .g-label { padding-left: 28px; }
+.g-row-task .g-dot { width: 6px; height: 6px; border-radius: 50%; opacity: .55; }
+.g-bar-task {
+  top: 6px; bottom: 6px; border-radius: 4px;
+  border-color: color-mix(in srgb, var(--c) 45%, var(--panel));
+  background: color-mix(in srgb, var(--c) 6%, var(--panel));
+}
+.g-bar-task .g-fill { background: color-mix(in srgb, var(--c) 30%, transparent); }
+.g-bar-task .g-bar-text { font-size: 11px; font-weight: 400; }
+.g-editable .g-track-empty { cursor: copy; }
+.g-editable .g-track-empty:hover { background: repeating-linear-gradient(135deg, transparent 0 6px, var(--sel) 6px 12px); }
+
+.g-day-cell { padding: 4px 2px; text-align: center; }
+.g-weekend { background: var(--alt); }
+
+.g-head-track { height: auto; }
+.g-marker-row { position: relative; height: 20px; border-top: 1px solid var(--line); }
+.g-marker-flag {
+  position: absolute; top: 3px; max-width: 200px; height: 14px; padding: 0 6px; border-radius: 3px;
+  background: var(--mc); color: #fff; font-size: 10.5px; line-height: 14px; white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis; cursor: pointer;
+}
+.g-marker-flag.selected { outline: 2px solid var(--text); outline-offset: 1px; }
+.g-marker { position: absolute; top: 0; bottom: 0; pointer-events: none; }
+.g-marker-line { width: 0; margin-left: -1px; border-left: 2px solid var(--mc); }
+.g-marker-period {
+  background: color-mix(in srgb, var(--mc) 13%, transparent);
+  border-left: 2px solid var(--mc); border-right: 2px solid var(--mc);
+}
+.g-marker.selected { background-color: color-mix(in srgb, var(--mc) 22%, transparent); border-width: 3px; }
+
+.g-note-row { position: relative; height: 26px; border-top: 1px solid var(--line); }
+.g-note {
+  position: absolute; top: 3px; height: 20px; padding: 0 6px; border: 1px solid transparent; border-radius: 4px;
+  background: transparent; color: var(--text); font: inherit; font-size: 11.5px; line-height: 18px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.g-note.auto { color: var(--muted); font-style: italic; }
+.g-note-input { min-width: 0; }
+.g-note-input:hover { border-color: var(--line); }
+.g-note-input:focus { border-color: var(--accent); background: var(--input); color: var(--text); font-style: normal; outline: none; }
+.g-note-input::placeholder { color: var(--muted); opacity: .6; }
+
+.g-editable .g-label { cursor: grab; }
+.g-row-dragging { opacity: .4; }
+.g-drop-line { position: absolute; left: 0; right: 0; z-index: 8; height: 3px; border-radius: 2px; background: var(--accent); pointer-events: none; }
+.g-row.g-drop-inside .g-label { background: linear-gradient(var(--sel), var(--sel)) var(--panel); box-shadow: inset 0 0 0 2px var(--accent); }
+
+.no-panel > aside { display: none; }
+
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font: 14px/1.45 system-ui, -apple-system, 'Segoe UI', sans-serif; }
+#app { display: flex; flex-direction: column; height: 100vh; }
+a { color: var(--accent); }
+
+.r-head { display: flex; align-items: flex-start; gap: 16px; padding: 16px 20px; background: var(--panel); border-bottom: 1px solid var(--line); }
+.r-titles { flex: 1; min-width: 0; }
+.r-head h1 { margin: 0 0 4px; font-size: 20px; }
+.r-desc { margin: 0 0 4px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.r-meta { margin: 0; font-size: 12px; color: var(--muted); }
+.r-tools { display: flex; flex-wrap: wrap; gap: 4px; }
+.r-main { flex: 1; display: flex; min-height: 0; }
+.r-gantt { position: relative; flex: 1; min-width: 0; }
+.r-panel { flex: none; width: 400px; overflow: auto; padding: 16px 18px 28px; background: var(--panel); border-left: 1px solid var(--line); }
+
+.r-panel h2 { display: flex; align-items: center; gap: 8px; margin: 4px 0 8px; font-size: 17px; }
+.r-panel h3 { margin: 18px 0 8px; font-size: 13px; }
+.r-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.e-kind-r { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.r-metaline { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 12.5px; color: var(--muted); }
+.r-text { margin: 12px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.r-small { margin: 2px 0 6px; font-size: 12px; }
+.r-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0 12px; }
+.r-stat { padding: 10px; border: 1px solid var(--line); border-radius: 8px; }
+.r-stat b { display: block; font-size: 18px; }
+.r-stat span { font-size: 11.5px; color: var(--muted); }
+.r-card {
+  display: block; width: 100%; margin-bottom: 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
+  background: none; color: inherit; font: inherit; text-align: left; cursor: pointer;
+}
+.r-card:hover { border-color: var(--c); }
+.r-card-top { display: flex; align-items: center; gap: 8px; margin-bottom: 2px; }
+.r-card-top b { flex: 1; }
+.r-epic { margin-bottom: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; }
+.r-epic-head { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+.r-epic-head b { flex: 1; }
+.r-epic-head:hover b { color: var(--accent); }
+.r-tasks { margin: 8px 0 0; padding: 0; list-style: none; }
+.r-tasks li { display: flex; gap: 8px; padding: 5px 0; border-top: 1px solid var(--line-week); font-size: 13px; }
+.r-ti { flex: none; width: 16px; text-align: center; color: var(--b); }
+.r-tasks .done .r-tt { color: var(--muted); text-decoration: line-through; }
+.r-tm { margin-left: 8px; font-size: 11.5px; color: var(--muted); }
+.r-tn { font-size: 12px; color: var(--muted); white-space: pre-wrap; overflow-wrap: anywhere; }
+
+@media (max-width: 800px) {
+  :root { --label-w: 170px; }
+  #app { height: auto; min-height: 100vh; }
+  .r-head { flex-direction: column; padding: 12px 16px; }
+  .r-main { flex-direction: column; }
+  .r-gantt { flex: none; height: 60vh; }
+  .r-panel { width: auto; border-left: 0; border-top: 1px solid var(--line); padding: 14px 16px; }
+}
+@media print {
+  #app { height: auto; }
+  .r-tools { display: none; }
+}
+
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  else root.GanttModel = api;
+})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  'use strict';
+
+  const DAY_MS = 86400000;
+  const ITEM_STATUSES = ['planned', 'in-progress', 'done', 'at-risk'];
+  const TASK_STATUSES = ['todo', 'in-progress', 'done'];
+  const MARKER_COLORS = ['#ef4444', '#f59e0b', '#16a34a', '#0891b2', '#7c3aed', '#db2777'];
+  const PALETTE = ['#4f7cff', '#16a34a', '#f59e0b', '#db2777', '#0891b2', '#7c3aed', '#ea580c', '#64748b'];
+  const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const PLAN_BLOCK = /<script[^>]*\bid=["']gantt-plan["'][^>]*>([\s\S]*?)<\/script>/i;
+  const LINE_SEPARATORS = new RegExp('[' + String.fromCharCode(0x2028, 0x2029) + ']', 'g');
+
+  function parseDate(s) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s == null ? '' : s));
+    return m ? Math.round(Date.UTC(+m[1], +m[2] - 1, +m[3]) / DAY_MS) : NaN;
+  }
+  function formatDate(day) { return new Date(day * DAY_MS).toISOString().slice(0, 10); }
+  function isDate(s) { const d = parseDate(s); return Number.isFinite(d) && formatDate(d) === s; }
+  function addDays(s, n) { return formatDate(parseDate(s) + n); }
+  function today() { const n = new Date(); return Math.round(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) / DAY_MS); }
+  function mondayOf(day) { return day - ((new Date(day * DAY_MS).getUTCDay() + 6) % 7); }
+  function shortDate(day) { const d = new Date(day * DAY_MS); return `${String(d.getUTCDate()).padStart(2, '0')} ${MONTHS[d.getUTCMonth()]}`; }
+  function longDate(day) { return `${shortDate(day)} ${new Date(day * DAY_MS).getUTCFullYear()}`; }
+  function durationLabel(days) { const w = days / 7; return `${Number.isInteger(w) ? w : w.toFixed(1)} wk`; }
+  function mod(a, n) { return ((a % n) + n) % n; }
+
+  function timeline(plan) {
+    const sp = plan.sprint;
+    const tl = { start: parseDate(sp.start), sprintDays: sp.lengthWeeks * 7, count: sp.count, firstNumber: sp.firstNumber, prefix: sp.namePrefix };
+    tl.end = tl.start + tl.count * tl.sprintDays;
+    tl.sprints = [];
+    for (let i = 0; i < tl.count; i++) tl.sprints.push(sprintAt(tl, i));
+    return tl;
+  }
+  function sprintAt(tl, i) {
+    const start = tl.start + i * tl.sprintDays;
+    const number = tl.firstNumber + i;
+    return { index: i, number, name: `${tl.prefix} ${number}`.trim(), start, end: start + tl.sprintDays };
+  }
+  function sprintIndexOf(tl, day) { return Math.floor((day - tl.start) / tl.sprintDays); }
+  function span(item) { return { start: parseDate(item.start), end: parseDate(item.end) + 1 }; }
+  function spanLabel(tl, item) {
+    const s = span(item);
+    const a = sprintAt(tl, sprintIndexOf(tl, s.start)).number;
+    const b = sprintAt(tl, sprintIndexOf(tl, s.end - 1)).number;
+    return `${tl.prefix} ${a === b ? a : `${a}–${b}`}`.trim();
+  }
+  function isShort(tl, item) { const s = span(item); return s.end - s.start < tl.sprintDays; }
+  function isAligned(tl, item) {
+    const s = span(item);
+    return mod(s.start - tl.start, tl.sprintDays) === 0 && mod(s.end - tl.start, tl.sprintDays) === 0;
+  }
+  function snap(tl, day) { return tl.start + Math.round((day - tl.start) / tl.sprintDays) * tl.sprintDays; }
+  function aligned(tl, item) {
+    const s = span(item);
+    const start = snap(tl, s.start);
+    let end = snap(tl, s.end);
+    if (end - start < tl.sprintDays) end = start + tl.sprintDays;
+    return { start: formatDate(start), end: formatDate(end - 1) };
+  }
+
+  function clipSpan(tl, goalStart, goalEnd, start, end) {
+    const min = Math.min(tl.sprintDays, goalEnd - goalStart);
+    let s = Math.max(start, goalStart);
+    let e = Math.min(end, goalEnd);
+    if (e - s < min) {
+      if (start + end >= goalStart + goalEnd) { e = Math.min(Math.max(e, goalStart + min), goalEnd); s = e - min; }
+      else { s = Math.max(Math.min(s, goalEnd - min), goalStart); e = s + min; }
+    }
+    return [s, e];
+  }
+
+  function isScheduled(item) { return !!(item.start && item.end); }
+
+  function spanOf(children) {
+    const kids = (children || []).filter(isScheduled);
+    if (!kids.length) return null;
+    return { start: Math.min(...kids.map(k => parseDate(k.start))), end: Math.max(...kids.map(k => parseDate(k.end) + 1)) };
+  }
+
+  function fitToChildren(parent, children) {
+    const s = spanOf(children);
+    if (!s) return false;
+    const start = formatDate(s.start);
+    const end = formatDate(s.end - 1);
+    if (parent.start === start && parent.end === end) return false;
+    parent.start = start;
+    parent.end = end;
+    return true;
+  }
+
+  function fitGoalToEpics(goal) { return fitToChildren(goal, goal.epics); }
+
+  function coverSprints(tl, start, end) {
+    return [tl.start + sprintIndexOf(tl, start) * tl.sprintDays, tl.start + (sprintIndexOf(tl, end - 1) + 1) * tl.sprintDays];
+  }
+
+  function fitEpicToTasks(tl, epic) {
+    const s = spanOf(epic.tasks);
+    if (!s) return false;
+    const [a, b] = coverSprints(tl, s.start, s.end);
+    const start = formatDate(a);
+    const end = formatDate(b - 1);
+    if (epic.start === start && epic.end === end) return false;
+    epic.start = start;
+    epic.end = end;
+    return true;
+  }
+
+  function fitPlan(plan) {
+    const tl = timeline(plan);
+    let changed = 0;
+    for (const g of plan.goals) {
+      for (const e of g.epics) if (fitEpicToTasks(tl, e)) changed++;
+      if (fitGoalToEpics(g)) changed++;
+    }
+    return changed;
+  }
+
+  function scheduleTasks(plan, epicIds) {
+    const only = epicIds ? new Set(epicIds) : null;
+    let n = 0;
+    for (const g of plan.goals) {
+      for (const e of g.epics) {
+        if (only && !only.has(e.id)) continue;
+        for (const t of e.tasks) {
+          if (isScheduled(t)) continue;
+          t.start = e.start;
+          t.end = e.end;
+          n++;
+        }
+      }
+    }
+    return n;
+  }
+
+  function shiftFrom(plan, id, delta) {
+    const found = findItem(plan, id);
+    if (!found || !delta) return 0;
+    const tl = timeline(plan);
+    const whole = Math.sign(delta) * Math.ceil(Math.abs(delta) / tl.sprintDays) * tl.sprintDays;
+    const days = found.kind === 'task' ? delta : whole;
+    let on = false;
+    let moved = 0;
+    const move = (x, d) => {
+      if (!isScheduled(x)) return;
+      x.start = addDays(x.start, d);
+      x.end = addDays(x.end, d);
+      moved++;
+    };
+    for (const g of plan.goals) {
+      if (g.id === id) on = true;
+      if (on && !g.epics.length) move(g, whole);
+      for (const e of g.epics) {
+        if (e.id === id) on = true;
+        if (on && !e.tasks.some(isScheduled)) move(e, whole);
+        for (const t of e.tasks) {
+          if (t.id === id) on = true;
+          if (on) move(t, days);
+        }
+      }
+    }
+    return moved;
+  }
+
+  function clipTaskSpan(parentStart, parentEnd, start, end) {
+    const len = Math.max(1, Math.min(end - start, parentEnd - parentStart));
+    if (end <= parentStart) return [parentStart, parentStart + len];
+    if (start >= parentEnd) return [parentEnd - len, parentEnd];
+    return [Math.max(start, parentStart), Math.min(end, parentEnd)];
+  }
+
+  function clipChildren(tl, parent, children, clip) {
+    const p = span(parent);
+    let changed = 0;
+    for (const child of children.filter(isScheduled)) {
+      const o = span(child);
+      const [s, e] = clip(p.start, p.end, o.start, o.end);
+      if (s !== o.start || e !== o.end) {
+        child.start = formatDate(s);
+        child.end = formatDate(e - 1);
+        changed++;
+      }
+    }
+    return changed;
+  }
+
+  function clipTasksToEpic(tl, epic) { return clipChildren(tl, epic, epic.tasks, clipTaskSpan); }
+
+  function clipEpicsToGoal(tl, goal) {
+    let changed = clipChildren(tl, goal, goal.epics, (a, b, s, e) => clipSpan(tl, a, b, s, e));
+    for (const e of goal.epics) changed += clipTasksToEpic(tl, e);
+    return changed;
+  }
+
+  function statusOf(value, allowed, fallback) {
+    const v = String(value == null ? '' : value).trim().toLowerCase().replace(/[\s_]+/g, '-');
+    return allowed.includes(v) ? v : fallback;
+  }
+
+  function normalize(input) {
+    const src = typeof input === 'string' ? JSON.parse(input) : input;
+    if (!src || typeof src !== 'object' || Array.isArray(src)) throw new Error('Plan must be a JSON object');
+    const { version, title, description, sprint, sprintNotes, markers, goals, ...extra } = JSON.parse(JSON.stringify(src));
+    const s = Object.assign({}, sprint);
+    const sp = {
+      start: s.start == null || s.start === '' ? formatDate(mondayOf(today())) : s.start,
+      lengthWeeks: int(s.lengthWeeks, 2, 1, 52, 'sprint.lengthWeeks'),
+      count: int(s.count, 6, 1, 520, 'sprint.count'),
+      firstNumber: int(s.firstNumber, 1, -1e6, 1e6, 'sprint.firstNumber'),
+      namePrefix: typeof s.namePrefix === 'string' ? s.namePrefix : 'Sprint',
+    };
+    if (!isDate(sp.start)) throw new Error(`sprint.start must be a YYYY-MM-DD date, got ${JSON.stringify(sp.start)}`);
+    const plan = { version: 1, title: text(title, 'Untitled plan'), description: text(description, ''), sprint: sp, sprintNotes: cleanNotes(sprintNotes), ...extra, markers: [], goals: [] };
+    const tl = timeline(plan);
+    const ids = new Set();
+    plan.markers = list(markers, 'markers').map(normMarker);
+    plan.goals = list(goals, 'goals').map(normGoal);
+    return plan;
+
+    function normMarker(raw, i) {
+      const path = `markers[${i}]`;
+      const { id, title, color, start, end, visible, ...rest } = asObj(raw, path);
+      const s = checkedDate(start, `${path}.start`);
+      const marker = {
+        id: uid(id, 'm'), title: text(title, 'Special date'),
+        color: /^#[0-9a-f]{6}$/i.test(color || '') ? color.toLowerCase() : MARKER_COLORS[i % MARKER_COLORS.length],
+        start: formatDate(s),
+      };
+      if (end != null && end !== '') {
+        const e = checkedDate(end, `${path}.end`);
+        marker.start = formatDate(Math.min(s, e));
+        marker.end = formatDate(Math.max(s, e));
+      }
+      marker.visible = visible !== false;
+      return Object.assign(marker, rest);
+    }
+
+    function normGoal(raw, gi) {
+      const path = `goals[${gi}]`;
+      const { id, title, status, start, end, color, owner, description, epics, sprints, startSprint, endSprint, ...rest } = asObj(raw, path);
+      const goal = {
+        id: uid(id, 'g'), title: text(title, 'New goal'), status: statusOf(status, ITEM_STATUSES, 'planned'), start, end,
+        color: /^#[0-9a-f]{6}$/i.test(color || '') ? color.toLowerCase() : PALETTE[gi % PALETTE.length],
+      };
+      if (owner) goal.owner = String(owner);
+      goal.description = text(description, '');
+      Object.assign(goal, rest);
+      goal.epics = list(epics, `${path}.epics`).map((e, ei) => normEpic(e, `${path}.epics[${ei}]`));
+      applyDates(goal, { sprints, startSprint, endSprint }, path, () => spanOf(goal.epics) || { start: tl.start, end: tl.start + tl.sprintDays });
+      for (const e of goal.epics) if (!e.start) { e.start = goal.start; e.end = goal.end; }
+      fitGoalToEpics(goal);
+      return goal;
+    }
+
+    function normEpic(raw, path) {
+      const { id, title, status, start, end, owner, description, tasks, sprints, startSprint, endSprint, ...rest } = asObj(raw, path);
+      const epic = { id: uid(id, 'e'), title: text(title, 'New epic'), status: statusOf(status, ITEM_STATUSES, 'planned'), start, end };
+      if (owner) epic.owner = String(owner);
+      epic.description = text(description, '');
+      Object.assign(epic, rest);
+      epic.tasks = list(tasks, `${path}.tasks`).map((t, ti) => normTask(t, `${path}.tasks[${ti}]`));
+      applyDates(epic, { sprints, startSprint, endSprint }, path, () => {
+        const s = spanOf(epic.tasks);
+        if (!s) return null;
+        const [start, end] = coverSprints(tl, s.start, s.end);
+        return { start, end };
+      });
+      fitEpicToTasks(tl, epic);
+      return epic;
+    }
+
+    function normTask(raw, path) {
+      const { id, title, status, done, start, end, sprints, startSprint, endSprint, assignee, estimate, notes, ...rest } = asObj(raw, path);
+      const task = { id: uid(id, 't'), title: text(title, 'New task'), status: statusOf(status, TASK_STATUSES, done === true ? 'done' : 'todo'), start, end };
+      applyDates(task, { sprints, startSprint, endSprint }, path, null, 1);
+      if (!task.start) { delete task.start; delete task.end; }
+      if (assignee) task.assignee = String(assignee);
+      if (estimate != null && estimate !== '') task.estimate = String(estimate);
+      if (notes) task.notes = String(notes);
+      return Object.assign(task, rest);
+    }
+
+    function applyDates(item, ref, path, fallback, length = tl.sprintDays) {
+      const r = sprintRef(ref, path);
+      if (r) { item.start = formatDate(r.start); item.end = formatDate(r.end - 1); return; }
+      let s = item.start == null || item.start === '' ? NaN : checkedDate(item.start, `${path}.start`);
+      let e = item.end == null || item.end === '' ? NaN : checkedDate(item.end, `${path}.end`) + 1;
+      if (Number.isNaN(s) && Number.isNaN(e)) {
+        const f = fallback && fallback();
+        if (!f) { item.start = undefined; item.end = undefined; return; }
+        s = f.start; e = f.end;
+      } else if (Number.isNaN(s)) s = e - length;
+      else if (Number.isNaN(e)) e = s + length;
+      if (e <= s) [s, e] = [e - 1, s + 1];
+      item.start = formatDate(s);
+      item.end = formatDate(e - 1);
+    }
+
+    function sprintRef(ref, path) {
+      let a, b;
+      if (ref.sprints != null) {
+        const v = ref.sprints;
+        if (typeof v === 'number') a = b = v;
+        else if (Array.isArray(v) && v.length) { a = Number(v[0]); b = Number(v[v.length - 1]); }
+        else {
+          const m = /^\s*(\d+)\s*(?:(?:-|–|\.\.)\s*(\d+))?\s*$/.exec(String(v));
+          if (m) { a = +m[1]; b = m[2] == null ? a : +m[2]; }
+        }
+        if (!Number.isInteger(a) || !Number.isInteger(b)) throw new Error(`${path}.sprints must look like 3, "3-5" or [3, 5]; got ${JSON.stringify(v)}`);
+      } else if (ref.startSprint != null || ref.endSprint != null) {
+        a = Number(ref.startSprint != null ? ref.startSprint : ref.endSprint);
+        b = Number(ref.endSprint != null ? ref.endSprint : a);
+        if (!Number.isInteger(a) || !Number.isInteger(b)) throw new Error(`${path}.startSprint/endSprint must be integers`);
+      } else return null;
+      if (b < a) [a, b] = [b, a];
+      return { start: sprintAt(tl, a - tl.firstNumber).start, end: sprintAt(tl, b - tl.firstNumber).end };
+    }
+
+    function uid(id, prefix) {
+      if ((typeof id === 'string' || typeof id === 'number') && String(id) !== '' && !ids.has(String(id))) {
+        ids.add(String(id));
+        return String(id);
+      }
+      let c;
+      do c = `${prefix}-${Math.random().toString(36).slice(2, 8)}`; while (ids.has(c));
+      ids.add(c);
+      return c;
+    }
+  }
+
+  function cleanNotes(notes) {
+    const out = {};
+    if (!notes || typeof notes !== 'object' || Array.isArray(notes)) return out;
+    for (const [k, v] of Object.entries(notes)) {
+      if (/^-?\d+$/.test(k) && typeof v === 'string' && v.trim()) out[k] = v.trim();
+    }
+    return out;
+  }
+
+  function epicsEndingIn(plan, sprint) {
+    const titles = [];
+    for (const g of plan.goals) {
+      for (const e of g.epics) {
+        const end = parseDate(e.end);
+        if (end >= sprint.start && end < sprint.end) titles.push(e.title);
+      }
+    }
+    return titles;
+  }
+
+  function sprintNote(plan, sprint) {
+    const custom = plan.sprintNotes && plan.sprintNotes[sprint.number];
+    return custom ? { text: custom, auto: false } : { text: epicsEndingIn(plan, sprint).join(', '), auto: true };
+  }
+
+  function asObj(raw, path) {
+    if (typeof raw === 'string') return { title: raw };
+    if (!raw || typeof raw !== 'object' || Array.isArray(raw)) throw new Error(`${path} must be an object or a string`);
+    return raw;
+  }
+  function list(v, path) {
+    if (v == null) return [];
+    if (!Array.isArray(v)) throw new Error(`${path} must be an array`);
+    return v;
+  }
+  function text(v, def) { return v == null ? def : String(v); }
+  function int(v, def, min, max, path) {
+    if (v == null || v === '') return def;
+    const n = Number(v);
+    if (!Number.isInteger(n) || n < min || n > max) throw new Error(`${path} must be an integer from ${min} to ${max}, got ${JSON.stringify(v)}`);
+    return n;
+  }
+  function checkedDate(v, path) {
+    if (!isDate(v)) throw new Error(`${path} must be a YYYY-MM-DD date, got ${JSON.stringify(v)}`);
+    return parseDate(v);
+  }
+
+  function validate(plan) {
+    const tl = timeline(plan);
+    const out = [];
+    const add = (level, item, message) => out.push({ level, id: item.id, title: item.title, message });
+    const check = (item, kind) => {
+      const s = span(item);
+      if (s.end - s.start < tl.sprintDays) add('warning', item, `${kind} is shorter than one sprint (${durationLabel(s.end - s.start)} < ${durationLabel(tl.sprintDays)})`);
+      else if (!isAligned(tl, item)) add('info', item, `${kind} is not aligned to sprint boundaries`);
+      if (s.end <= tl.start || s.start >= tl.end) add('warning', item, `${kind} is outside the sprint timeline`);
+      else if (s.start < tl.start || s.end > tl.end) add('info', item, `${kind} extends beyond the sprint timeline`);
+    };
+    for (const g of plan.goals) {
+      check(g, 'Goal');
+      for (const e of g.epics) {
+        check(e, 'Epic');
+        for (const t of e.tasks.filter(isScheduled)) {
+          const s = span(t);
+          if (s.end <= tl.start || s.start >= tl.end) add('warning', t, 'Task is outside the sprint timeline');
+        }
+      }
+    }
+    return out;
+  }
+
+  function progress(item) {
+    const tasks = item.epics ? item.epics.flatMap(e => e.tasks) : item.tasks || [];
+    if (tasks.length) {
+      const done = tasks.filter(t => t.status === 'done').length;
+      return { done, total: tasks.length, ratio: done / tasks.length };
+    }
+    if (item.epics && item.epics.length) {
+      const done = item.epics.filter(e => e.status === 'done').length;
+      return { done: 0, total: 0, ratio: done / item.epics.length };
+    }
+    return { done: 0, total: 0, ratio: item.status === 'done' ? 1 : 0 };
+  }
+
+  function findItem(plan, id) {
+    for (let gi = 0; gi < plan.goals.length; gi++) {
+      const g = plan.goals[gi];
+      if (g.id === id) return { kind: 'goal', item: g, goal: g, index: gi };
+      for (let ei = 0; ei < g.epics.length; ei++) {
+        const e = g.epics[ei];
+        if (e.id === id) return { kind: 'epic', item: e, goal: g, index: ei };
+        for (let ti = 0; ti < e.tasks.length; ti++) if (e.tasks[ti].id === id) return { kind: 'task', item: e.tasks[ti], goal: g, epic: e, index: ti };
+      }
+    }
+    return null;
+  }
+
+  function newId(plan, prefix) {
+    let c;
+    do c = `${prefix}-${Math.random().toString(36).slice(2, 8)}`; while (findItem(plan, c));
+    return c;
+  }
+
+  function extractPlan(html) {
+    const m = PLAN_BLOCK.exec(html);
+    if (!m) throw new Error('No gantt-plan data block found. Is this a Gantt Planner report?');
+    return JSON.parse(m[1]);
+  }
+
+  function toScriptJson(plan) {
+    return JSON.stringify(plan, null, 2).replace(/<(?=[/!])/g, '\\u003c').replace(LINE_SEPARATORS, c => '\\u' + c.charCodeAt(0).toString(16));
+  }
+
+  function summary(plan) {
+    const tl = timeline(plan);
+    const range = item => `${spanLabel(tl, item)} (${item.start} .. ${item.end})`;
+    const count = p => (p.total ? `, ${p.done}/${p.total} tasks done` : '');
+    const mark = { done: 'x', 'in-progress': '~', todo: ' ' };
+    const lines = [`# ${plan.title}`];
+    if (plan.description) lines.push(plan.description);
+    lines.push(`Sprints: ${tl.sprints[0].name} .. ${tl.sprints[tl.count - 1].name}, ${plan.sprint.lengthWeeks} week(s) each, ${formatDate(tl.start)} .. ${formatDate(tl.end - 1)}`);
+    for (const s of tl.sprints) {
+      const note = sprintNote(plan, s);
+      if (note.text) lines.push(`${s.name}: ${note.text}${note.auto ? ' (auto)' : ''}`);
+    }
+    for (const m of plan.markers || []) lines.push(`Special date [${m.id}] ${m.title} ${m.start}${m.end ? ` .. ${m.end}` : ''}${m.visible ? '' : ' (hidden)'}`);
+    for (const g of plan.goals) {
+      lines.push('', `[${g.id}] GOAL ${g.title} - ${range(g)} - ${g.status}${count(progress(g))}`);
+      for (const e of g.epics) {
+        lines.push(`  [${e.id}] EPIC ${e.title} - ${range(e)} - ${e.status}${count(progress(e))}`);
+        for (const t of e.tasks) lines.push(`    [${mark[t.status]}] [${t.id}] ${t.title}${t.assignee ? ` @${t.assignee}` : ''}${t.estimate ? ` (${t.estimate})` : ''}${isScheduled(t) ? ` - ${range(t)}` : ' - not scheduled'}`);
+      }
+    }
+    const issues = validate(plan);
+    if (issues.length) {
+      lines.push('', 'Issues:');
+      for (const i of issues) lines.push(`  ${i.level}: [${i.id}] ${i.title}: ${i.message}`);
+    }
+    return lines.join('\n');
+  }
+
+  const NO_GOAL = 'none';
+
+  function mergeJira(plan, data) {
+    const byRank = (a, b) => {
+      if (!a.rank !== !b.rank) return a.rank ? -1 : 1;
+      return a.rank < b.rank ? -1 : a.rank > b.rank ? 1 : 0;
+    };
+    const status = (category, old) => {
+      if (category === 'done') return 'done';
+      if (old === 'at-risk') return old;
+      return category === 'indeterminate' ? 'in-progress' : 'planned';
+    };
+    const taskStatus = category => (category === 'done' ? 'done' : category === 'indeterminate' ? 'in-progress' : 'todo');
+    const openGoals = data.goals.filter(g => g.category !== 'done').sort(byRank);
+    const open = new Set(openGoals.map(g => g.id));
+    const epicsOf = new Map();
+    for (const e of data.epics.slice().sort(byRank)) {
+      const gid = e.goalId && open.has(e.goalId) ? e.goalId : NO_GOAL;
+      if (!epicsOf.has(gid)) epicsOf.set(gid, []);
+      epicsOf.get(gid).push(e);
+    }
+    const oldGoals = new Map();
+    const oldEpics = new Map();
+    const oldTasks = new Map();
+    for (const g of plan.goals) {
+      if (g.jira && g.jira.goalId != null) oldGoals.set(String(g.jira.goalId), g);
+      for (const e of g.epics) {
+        if (e.jira && e.jira.key) oldEpics.set(e.jira.key, e);
+        for (const t of e.tasks) if (t.jira && t.jira.key) oldTasks.set(t.jira.key, t);
+      }
+    }
+    const stats = { goals: 0, epics: 0, tasks: 0, added: 0, removed: 0 };
+    const isJira = x => !!(x.jira && x.jira.key);
+
+    const taskFrom = t => {
+      const old = oldTasks.get(t.key);
+      oldTasks.delete(t.key);
+      stats.tasks++;
+      const jira = { key: t.key, url: t.url };
+      if (old) {
+        const next = Object.assign({}, old, { title: t.title, status: taskStatus(t.category), jira });
+        if (t.assignee) next.assignee = t.assignee;
+        return next;
+      }
+      stats.added++;
+      const task = { id: t.key, title: t.title, status: taskStatus(t.category) };
+      if (t.assignee) task.assignee = t.assignee;
+      task.jira = jira;
+      return task;
+    };
+
+    const tasksFor = (e, old) => {
+      if (!e.tasks) {
+        if (!old) return [];
+        for (const t of old.tasks) if (isJira(t)) oldTasks.delete(t.jira.key);
+        return old.tasks;
+      }
+      const local = old ? old.tasks.filter(t => !isJira(t)) : [];
+      return e.tasks.slice().sort(byRank).map(taskFrom).concat(local);
+    };
+
+    const epicFrom = e => {
+      const old = oldEpics.get(e.key);
+      oldEpics.delete(e.key);
+      stats.epics++;
+      const jira = { key: e.key, url: e.url };
+      const tasks = tasksFor(e, old);
+      if (old) return Object.assign({}, old, { title: e.title, status: status(e.category, old.status), jira, tasks });
+      stats.added++;
+      return { id: e.key, title: e.title, status: status(e.category), description: '', jira, tasks };
+    };
+
+    const defs = openGoals.map(g => ({ id: g.id, title: g.title, color: g.color, category: g.category }));
+    if (epicsOf.has(NO_GOAL)) defs.push({ id: NO_GOAL, title: 'Epics without a goal in Product GO', color: '#64748b', category: 'new' });
+    const synced = defs.map(d => {
+      const old = oldGoals.get(d.id);
+      oldGoals.delete(d.id);
+      stats.goals++;
+      const epics = (epicsOf.get(d.id) || []).map(epicFrom);
+      if (old) {
+        const local = old.epics.filter(e => !isJira(e));
+        return Object.assign({}, old, { title: d.title, status: status(d.category, old.status), epics: epics.concat(local) });
+      }
+      stats.added++;
+      const goal = { id: `goal-${d.id}`, title: d.title, status: status(d.category), description: '', jira: { goalId: d.id }, epics };
+      if (/^#[0-9a-f]{6}$/i.test(d.color || '')) goal.color = d.color.toLowerCase();
+      return goal;
+    });
+
+    stats.removed = oldGoals.size + oldEpics.size + oldTasks.size;
+    const local = plan.goals
+      .filter(g => !(g.jira && g.jira.goalId != null))
+      .map(g => Object.assign({}, g, { epics: g.epics.filter(e => !isJira(e)) }));
+    const next = normalize(Object.assign({}, plan, {
+      jira: Object.assign({}, plan.jira, { baseUrl: data.baseUrl, projectKey: data.projectKey, syncedAt: new Date().toISOString() }),
+      goals: synced.concat(local),
+    }));
+    return { plan: next, stats };
+  }
+
+  return {
+    ITEM_STATUSES, TASK_STATUSES, PALETTE, MARKER_COLORS, sprintNote, epicsEndingIn, mergeJira, clipSpan, clipEpicsToGoal, clipTasksToEpic, fitGoalToEpics, fitPlan, isScheduled, coverSprints, clipTaskSpan, scheduleTasks, shiftFrom,
+    parseDate, formatDate, isDate, addDays, today, mondayOf, shortDate, longDate, durationLabel,
+    timeline, sprintAt, sprintIndexOf, span, spanLabel, isShort, isAligned, snap, aligned,
+    normalize, validate, progress, findItem, newId, extractPlan, toScriptJson, summary,
+  };
+});
+
+;
+(function (root, factory) {
+  root.GanttView = factory(root.GanttModel);
+})(typeof globalThis !== 'undefined' ? globalThis : this, function (M) {
+  'use strict';
+
+  function h(tag, props, ...kids) {
+    const n = document.createElement(tag);
+    if (props) for (const k of Object.keys(props)) {
+      const v = props[k];
+      if (v == null || v === false) continue;
+      if (k === 'class') n.className = v;
+      else if (k === 'text') n.textContent = v;
+      else if (k === 'style') Object.assign(n.style, v);
+      else if (k === 'vars') for (const p of Object.keys(v)) n.style.setProperty(p, v[p]);
+      else if (k === 'dataset') Object.assign(n.dataset, v);
+      else if (k.startsWith('on') && typeof v === 'function') n.addEventListener(k.slice(2), v);
+      else n.setAttribute(k, v === true ? '' : v);
+    }
+    for (const c of kids.flat(Infinity)) if (c != null && c !== false && c !== '') n.append(c instanceof Node ? c : String(c));
+    return n;
+  }
+
+  const MIN_PX_PER_WEEK = 7;
+  const MAX_PX_PER_WEEK = 420;
+  function clampZoom(pxPerWeek) { return Math.min(MAX_PX_PER_WEEK, Math.max(MIN_PX_PER_WEEK, pxPerWeek)); }
+  function stepZoom(pxPerWeek, dir) { return clampZoom(dir > 0 ? pxPerWeek * 1.4 : pxPerWeek / 1.4); }
+
+  function wheelZoom(container, zoomBy) {
+    container.addEventListener('wheel', ev => {
+      const sc = container.querySelector(':scope > .g-scroll');
+      if (!sc || !(ev.ctrlKey || (ev.target.closest && ev.target.closest('.g-head')))) return;
+      ev.preventDefault();
+      const labelW = parseFloat(getComputedStyle(container).getPropertyValue('--label-w')) || 300;
+      const offset = Math.max(0, ev.clientX - sc.getBoundingClientRect().left - labelW);
+      const day = (sc.scrollLeft + offset) / Number(sc.dataset.ppd);
+      zoomBy(Math.pow(1.0018, -ev.deltaY * (ev.deltaMode === 1 ? 33 : 1)));
+      const next = container.querySelector(':scope > .g-scroll');
+      if (next) next.scrollLeft = day * Number(next.dataset.ppd) - offset;
+    }, { passive: false });
+  }
+
+  function days(n) { return `${n} day${n === 1 ? '' : 's'}`; }
+  function taskDates(s, e) { return e - s === 1 ? M.shortDate(s) : `${M.shortDate(s)} – ${M.shortDate(e - 1)}`; }
+
+  function watchResize(el, fn) {
+    let frame = 0;
+    new ResizeObserver(() => { cancelAnimationFrame(frame); frame = requestAnimationFrame(fn); }).observe(el);
+  }
+
+  const LEVELS = [
+    ['goals', 'Only goals', 'Show goals only'],
+    ['epics', 'Show epics', 'Show goals and epics, hide tasks'],
+    ['tasks', 'Show tasks', 'Show everything'],
+  ];
+
+  function setLevel(plan, state, level) {
+    state.expanded = new Set(level === 'goals' ? [] : plan.goals.map(g => g.id));
+    state.collapsed = new Set(level === 'epics' ? plan.goals.flatMap(g => g.epics.map(e => e.id)) : []);
+  }
+
+  function levelOf(plan, state) {
+    const goals = plan.goals.map(g => g.id);
+    const epics = plan.goals.flatMap(g => g.epics.map(e => e.id));
+    if (!goals.some(id => state.expanded.has(id))) return 'goals';
+    if (!goals.every(id => state.expanded.has(id))) return null;
+    if (!epics.some(id => state.collapsed.has(id))) return 'tasks';
+    return epics.every(id => state.collapsed.has(id)) ? 'epics' : null;
+  }
+
+  function levelButtons(onPick) {
+    return LEVELS.map(([level, label, title]) => {
+      const b = h('button', { class: 'btn', title, onclick: () => onPick(level) }, label);
+      b.dataset.level = level;
+      return b;
+    });
+  }
+
+  function markLevel(buttons, level) {
+    for (const b of buttons) b.classList.toggle('on', b.dataset.level === level);
+  }
+
+  let suppressClick = false;
+
+  function render(container, plan, opts) {
+    const o = Object.assign({
+      editable: false, pxPerWeek: 40, expanded: new Set(), selectedId: null,
+      onSelect() {}, onToggle() {}, onMove() {}, onReorder() {}, onPlace() {}, onPush() {}, onSprintNote() {},
+    }, opts);
+    const tl = M.timeline(plan);
+    const weeks = (tl.end - tl.start) / 7;
+    const labelW = parseFloat(getComputedStyle(container).getPropertyValue('--label-w')) || 300;
+    const avail = o.fit ? (o.availWidth != null ? o.availWidth : container.clientWidth - labelW - 1) : 0;
+    const pxPerWeek = o.fit ? Math.max(o.minPxPerWeek || 14, avail / weeks) : o.pxPerWeek;
+    const ppd = pxPerWeek / 7;
+    const W = Math.round((tl.end - tl.start) * ppd);
+    const x = d => (d - tl.start) * ppd;
+    const px = v => `${Math.round(v)}px`;
+    const now = M.today();
+    const isSel = id => id === o.selectedId;
+    const markers = (plan.markers || []).filter(m => m.visible).map(m => {
+      const s = M.parseDate(m.start);
+      const e = m.end ? M.parseDate(m.end) + 1 : null;
+      return { m, s, e, tip: `${m.title}: ${M.longDate(s)}${e ? ` – ${M.longDate(e - 1)}` : ''}` };
+    });
+    const hasToday = now >= tl.start && now < tl.end;
+
+    const old = container.querySelector(':scope > .g-scroll');
+    const keep = o.keepScroll !== undefined ? o.keepScroll : old && { left: old.scrollLeft, top: old.scrollTop, ppd: Number(old.dataset.ppd) || ppd };
+    const scroller = h('div', { class: `g-scroll${o.editable ? ' g-editable' : ''}`, dataset: { ppd: String(ppd) } });
+    const inner = h('div', { class: 'g-inner' });
+    scroller.append(inner);
+
+    const sprintRow = h('div', { class: 'g-sprint-row' }, tl.sprints.map(s => h('div', {
+      class: 'g-sprint-cell',
+      style: { left: px(x(s.start)), width: px(tl.sprintDays * ppd) },
+      title: `${s.name}: ${M.longDate(s.start)} – ${M.longDate(s.end - 1)}`,
+    }, h('b', { text: s.name }), h('span', { text: `${M.shortDate(s.start)} – ${M.shortDate(s.end - 1)}` }))));
+    const noteRow = h('div', { class: 'g-note-row' }, tl.sprints.map(s => {
+      const note = M.sprintNote(plan, s);
+      const style = { left: px(x(s.start) + 2), width: px(Math.max(0, tl.sprintDays * ppd - 4)) };
+      const cls = `g-note${note.auto ? ' auto' : ''}`;
+      const about = note.auto ? (note.text ? `Epics that end in ${s.name}: ${note.text}` : `No epics end in ${s.name}`) : note.text;
+      if (!o.editable) return h('div', { class: cls, style, title: about, text: note.text });
+      const input = h('input', {
+        class: `${cls} g-note-input`, style, value: note.text, placeholder: 'No epics end here', spellcheck: 'false',
+        title: `${about}\n${note.auto ? 'Type to replace it. Clear the field to show the epics again.' : 'Clear the field to show the epics that end here.'}`,
+        dataset: { sprint: String(s.number) },
+      });
+      input.addEventListener('keydown', ev => {
+        if (ev.key === 'Enter') input.blur();
+        if (ev.key === 'Escape') { input.value = note.text; input.blur(); }
+      });
+      input.addEventListener('change', () => {
+        const value = input.value.trim();
+        if (note.auto && value === note.text) return;
+        o.onSprintNote(s.number, value);
+      });
+      return input;
+    }));
+    const weekRow = h('div', { class: 'g-week-row' });
+    if (ppd >= 22) {
+      for (let d = tl.start; d < tl.end; d++) {
+        const date = new Date(d * 86400000);
+        const dow = (date.getUTCDay() + 6) % 7;
+        weekRow.append(h('div', {
+          class: `g-week-cell g-day-cell${dow >= 5 ? ' g-weekend' : ''}`, style: { left: px(x(d)), width: px(ppd) },
+          title: M.longDate(d), text: dow === 0 ? M.shortDate(d) : String(date.getUTCDate()),
+        }));
+      }
+    } else {
+      for (let d = tl.start; d < tl.end; d += 7) {
+        weekRow.append(h('div', { class: 'g-week-cell', style: { left: px(x(d)), width: px(7 * ppd) }, text: pxPerWeek >= 40 ? M.shortDate(d) : '' }));
+      }
+    }
+    inner.append(h('div', { class: 'g-head' },
+      h('div', { class: 'g-corner', text: 'Goals / Epics' }),
+      h('div', { class: 'g-head-track', style: { width: px(W) } }, sprintRow, noteRow, weekRow,
+        markers.length > 0 && h('div', { class: 'g-marker-row' }, markers.map(({ m, s, tip }) => h('div', {
+          class: `g-marker-flag${isSel(m.id) ? ' selected' : ''}`, vars: { '--mc': m.color }, style: { left: px(x(s)) }, title: tip,
+          onclick: () => o.onSelect(m.id, 'marker'),
+        }, m.title))))));
+
+    const body = h('div', { class: 'g-body' });
+    const gridStyle = { width: px(W), backgroundSize: `${pxPerWeek}px 100%` };
+    if (ppd >= 8) {
+      gridStyle.backgroundImage = 'linear-gradient(to right, var(--line-week) 1px, transparent 1px), linear-gradient(to right, var(--line-day) 1px, transparent 1px)';
+      gridStyle.backgroundSize = `${pxPerWeek}px 100%, ${ppd}px 100%`;
+    }
+    const grid = h('div', { class: 'g-grid', style: gridStyle },
+      tl.sprints.map((s, i) => h('div', { class: `g-grid-sprint${i % 2 ? ' alt' : ''}`, style: { left: px(x(s.start)), width: px(tl.sprintDays * ppd) } })));
+    if (hasToday) grid.append(h('div', { class: 'g-today', title: `Today, ${M.longDate(now)}`, style: { left: px(x(now) + ppd / 2) } }));
+    for (const { m, s, e, tip } of markers) {
+      grid.append(h('div', {
+        class: `g-marker ${e ? 'g-marker-period' : 'g-marker-line'}${isSel(m.id) ? ' selected' : ''}`, title: tip, vars: { '--mc': m.color },
+        style: e ? { left: px(x(s)), width: px(Math.max(2, (e - s) * ppd)) } : { left: px(x(s)) },
+      }));
+    }
+    body.append(grid);
+
+    for (const g of plan.goals) {
+      const open = o.expanded.has(g.id);
+      body.append(row(g, 'goal', { goal: g }, open));
+      if (!open) continue;
+      for (const e of g.epics) {
+        const epicOpen = !(o.collapsed && o.collapsed.has(e.id));
+        body.append(row(e, 'epic', { goal: g }, epicOpen));
+        if (epicOpen) for (const t of e.tasks) body.append(row(t, 'task', { goal: g, epic: e }, false));
+      }
+    }
+    if (!plan.goals.length) {
+      body.append(h('div', { class: 'g-empty', text: o.editable ? 'No goals yet. Add one with “+ Goal”.' : 'This plan has no goals yet.' }));
+    }
+    inner.append(body);
+    container.replaceChildren(scroller);
+
+    if (o.fit && o.availWidth == null) {
+      const real = scroller.clientWidth - labelW - 1;
+      if (Math.abs(real - avail) > 0.5) return render(container, plan, Object.assign({}, opts, { availWidth: real, keepScroll: keep || null }));
+    }
+
+    if (keep) {
+      scroller.scrollLeft = keep.left * (ppd / keep.ppd);
+      scroller.scrollTop = keep.top;
+    } else if (hasToday) scroller.scrollLeft = Math.max(0, x(now) - 120);
+    return pxPerWeek;
+
+    function row(item, kind, ctx, open) {
+      const goal = ctx.goal;
+      const children = kind === 'goal' ? item.epics : kind === 'epic' ? item.tasks : null;
+      const caret = children
+        ? h('button', {
+          class: `g-caret${open ? ' open' : ''}`, title: open ? 'Collapse' : 'Expand', disabled: !children.length,
+          onclick: e => { e.stopPropagation(); o.onToggle(item.id); },
+        }, '▸')
+        : null;
+      const scheduled = M.isScheduled(item);
+      const label = h('div', { class: 'g-label', title: o.editable ? `${item.title}\nDrag up or down to change the priority` : item.title, dataset: { id: item.id, kind } },
+        caret,
+        h('span', { class: 'g-dot', vars: { '--c': goal.color } }),
+        h('span', { class: 'g-title', text: item.title }),
+        h('span', { class: 'g-meta', text: !scheduled ? 'not scheduled' : kind === 'task' ? taskDates(M.parseDate(item.start), M.parseDate(item.end) + 1) : M.spanLabel(tl, item) }));
+      label.addEventListener('click', () => { if (!suppressClick) o.onSelect(item.id, kind); });
+      if (o.editable) labelDrag(label, item, kind);
+      const track = h('div', { class: `g-track${scheduled ? '' : ' g-track-empty'}`, style: { width: px(W) } }, scheduled ? bar(item, kind, ctx) : null);
+      if (!scheduled && o.editable) {
+        track.title = 'Click a sprint to schedule this task';
+        track.addEventListener('click', ev => {
+          const day = tl.start + Math.floor((ev.clientX - track.getBoundingClientRect().left) / ppd);
+          o.onPlace(item.id, day);
+        });
+      }
+      const rowData = { id: item.id, kind, goal: goal.id, epic: kind === 'task' ? ctx.epic.id : kind === 'epic' ? item.id : '' };
+      return h('div', { class: `g-row g-row-${kind}${isSel(item.id) ? ' selected' : ''}`, dataset: rowData }, label, track);
+    }
+
+    function bar(item, kind, ctx) {
+      const goal = ctx.goal;
+      const s = M.parseDate(item.start);
+      const e = M.parseDate(item.end) + 1;
+      const pr = M.progress(item);
+      const short = kind !== 'task' && e - s < tl.sprintDays;
+      const b = h('div', {
+        class: ['g-bar', `g-bar-${kind}`, `st-${item.status}`, short && 'g-short', isSel(item.id) && 'selected'].filter(Boolean).join(' '),
+        dataset: { id: item.id, kind, goal: goal.id, epic: ctx.epic ? ctx.epic.id : '', s: String(s), e: String(e) },
+        vars: { '--c': goal.color },
+        style: { left: px(x(s)), width: px(Math.max(3, (e - s) * ppd)) },
+        title: [
+          item.title,
+          kind === 'task' ? `${M.longDate(s)} – ${M.longDate(e - 1)} (${days(e - s)})` : `${M.longDate(s)} – ${M.longDate(e - 1)} (${M.spanLabel(tl, item)}, ${M.durationLabel(e - s)})`,
+          `Status: ${item.status}${pr.total ? ` · ${pr.done}/${pr.total} tasks done` : ''}${item.assignee ? ` · ${item.assignee}` : ''}`,
+          short && '⚠ Shorter than one sprint',
+        ].filter(Boolean).join('\n'),
+      },
+      h('div', { class: 'g-fill', style: { width: `${Math.round(pr.ratio * 100)}%` } }),
+      h('span', { class: 'g-bar-text', text: item.title + (pr.total ? `  ${pr.done}/${pr.total}` : '') }),
+      o.editable && h('div', { class: 'g-h g-h-l' }),
+      o.editable && h('div', { class: 'g-h g-h-r' }));
+      if (o.editable) barDrag(b, item, kind, ctx, s, e);
+      else b.addEventListener('click', () => o.onSelect(item.id, kind));
+      return b;
+    }
+
+    function barDrag(b, item, kind, ctx, s0, e0) {
+      b.addEventListener('pointerdown', ev => {
+        if (ev.button !== 0) return;
+        ev.preventDefault();
+        const cls = ev.target.classList;
+        const mode = cls.contains('g-h-l') ? 'l' : cls.contains('g-h-r') ? 'r' : 'm';
+        const sd = kind === 'task' ? 1 : tl.sprintDays;
+        const snap = kind === 'task' ? d => Math.round(d) : d => M.snap(tl, d);
+        const dur = e0 - s0;
+        const x0 = ev.clientX;
+        const y0 = ev.clientY;
+        let reorder = null;
+        const bars = [...inner.querySelectorAll('.g-bar')];
+        const barOf = id => bars.find(n => n.dataset.id === id);
+        const kids = kind === 'goal' ? bars.filter(n => n !== b && n.dataset.goal === item.id)
+          : kind === 'epic' ? bars.filter(n => n.dataset.epic === item.id) : [];
+        const bound = kind === 'goal' ? item.epics.length > 0 : kind === 'epic' ? item.tasks.some(M.isScheduled) : false;
+        const ancestors = [];
+        if (kind === 'task') ancestors.push({ bar: barOf(ctx.epic.id), cover: true, others: ctx.epic.tasks.filter(t => t.id !== item.id && M.isScheduled(t)).map(M.span) });
+        if (kind !== 'goal') {
+          const epicId = kind === 'epic' ? item.id : ctx.epic.id;
+          ancestors.push({ bar: barOf(ctx.goal.id), others: ctx.goal.epics.filter(e => e.id !== epicId).map(M.span) });
+        }
+        let ns = s0, ne = e0, moved = false, tip = null;
+        b.setPointerCapture(ev.pointerId);
+
+        const push = mode === 'm' && ev.shiftKey;
+        const rows = [...inner.querySelectorAll('.g-row')];
+        const below = push ? rows.slice(rows.indexOf(b.closest('.g-row')) + 1).map(r => r.querySelector('.g-bar')).filter(Boolean) : [];
+        const restore = () => {
+          placeKid(b, [s0, e0]);
+          for (const k of below) k.style.transform = '';
+          for (const k of kids) { k.style.transform = ''; placeKid(k, [Number(k.dataset.s), Number(k.dataset.e)]); }
+          for (const a of ancestors) if (a.bar) placeKid(a.bar, [Number(a.bar.dataset.s), Number(a.bar.dataset.e)]);
+        };
+        const move = m => {
+          const dx = m.clientX - x0;
+          const dy = m.clientY - y0;
+          if (!moved && !reorder && mode === 'm' && Math.abs(dy) > 6 && Math.abs(dy) > Math.abs(dx)) reorder = startReorder(item, kind, b.closest('.g-row'));
+          if (reorder) { reorder.move(m); return; }
+          if (!moved && Math.abs(dx) < 4) return;
+          if (!moved) {
+            moved = true;
+            b.classList.add('dragging');
+            tip = document.body.appendChild(h('div', { class: 'g-drag-tip' }));
+          }
+          const dd = dx / ppd;
+          if (mode === 'm') {
+            ns = Math.min(Math.max(snap(s0 + dd), Math.min(tl.start, s0)), Math.max(tl.end - dur, s0));
+            ne = ns + dur;
+          } else if (mode === 'r') {
+            ne = Math.max(Math.min(snap(e0 + dd), bound ? e0 : Math.max(tl.end, e0)), s0 + sd);
+          } else {
+            ns = Math.min(Math.max(snap(s0 + dd), bound ? s0 : Math.min(tl.start, s0)), e0 - sd);
+          }
+          placeKid(b, [ns, ne]);
+          if (push) for (const k of below) k.style.transform = `translateX(${px((ns - s0) * ppd)})`;
+          else if (mode === 'm') for (const k of kids) k.style.transform = `translateX(${px((ns - s0) * ppd)})`;
+          else for (const k of kids) {
+            const ks = Number(k.dataset.s), ke = Number(k.dataset.e);
+            placeKid(k, k.dataset.kind === 'task' ? M.clipTaskSpan(ns, ne, ks, ke) : M.clipSpan(tl, ns, ne, ks, ke));
+          }
+          let cur = [ns, ne];
+          for (const a of ancestors) {
+            cur = [Math.min(cur[0], ...a.others.map(s => s.start)), Math.max(cur[1], ...a.others.map(s => s.end))];
+            if (a.cover) cur = M.coverSprints(tl, cur[0], cur[1]);
+            if (a.bar) placeKid(a.bar, cur);
+          }
+          tip.textContent = `${M.longDate(ns)} – ${M.longDate(ne - 1)} · ${kind === 'task' ? days(ne - ns) : M.durationLabel(ne - ns)}${push ? ' · with everything below' : ''}`;
+          tip.style.left = `${m.clientX + 14}px`;
+          tip.style.top = `${m.clientY + 18}px`;
+        };
+        const up = u => {
+          b.removeEventListener('pointermove', move);
+          b.removeEventListener('pointerup', up);
+          b.removeEventListener('pointercancel', up);
+          if (tip) tip.remove();
+          if (reorder) { reorder.end(u); return; }
+          if (!moved) { o.onSelect(item.id, kind); return; }
+          b.classList.remove('dragging');
+          if (u.type === 'pointercancel' || (ns === s0 && ne === e0)) { restore(); return; }
+          if (push) o.onPush(item.id, ns - s0);
+          else o.onMove(item.id, M.formatDate(ns), M.formatDate(ne - 1), { shiftChildren: mode === 'm', resized: mode !== 'm' });
+        };
+        b.addEventListener('pointermove', move);
+        b.addEventListener('pointerup', up);
+        b.addEventListener('pointercancel', up);
+      });
+    }
+
+    function placeKid(k, [ks, ke]) {
+      k.style.left = px(x(ks));
+      k.style.width = px(Math.max(3, (ke - ks) * ppd));
+    }
+
+    function labelDrag(label, item, kind) {
+      label.addEventListener('pointerdown', ev => {
+        if (ev.button !== 0 || ev.target.closest('.g-caret')) return;
+        const x0 = ev.clientX;
+        const y0 = ev.clientY;
+        let ctl = null;
+        label.setPointerCapture(ev.pointerId);
+        const move = m => {
+          if (!ctl && Math.hypot(m.clientX - x0, m.clientY - y0) < 6) return;
+          if (!ctl) ctl = startReorder(item, kind, label.closest('.g-row'));
+          ctl.move(m);
+        };
+        const up = u => {
+          label.removeEventListener('pointermove', move);
+          label.removeEventListener('pointerup', up);
+          label.removeEventListener('pointercancel', up);
+          if (!ctl) return;
+          suppressClick = true;
+          setTimeout(() => { suppressClick = false; });
+          ctl.end(u);
+        };
+        label.addEventListener('pointermove', move);
+        label.addEventListener('pointerup', up);
+        label.addEventListener('pointercancel', up);
+      });
+    }
+
+    function startReorder(item, kind, srcRow) {
+      const depth = { goal: 0, epic: 1, task: 2 };
+      const info = [...inner.querySelectorAll('.g-row')].map(el => ({ el, id: el.dataset.id, kind: el.dataset.kind, goal: el.dataset.goal, epic: el.dataset.epic }));
+      const blockOf = r => info.filter(x => x === r || (r.kind === 'goal' && x.goal === r.id) || (r.kind === 'epic' && x.epic === r.id && x !== r));
+      const bounds = r => {
+        const rows = blockOf(r);
+        return { top: rows[0].el.getBoundingClientRect().top, bottom: rows[rows.length - 1].el.getBoundingClientRect().bottom };
+      };
+      const self = info.find(x => x.el === srcRow);
+      const dimmed = self ? blockOf(self) : [];
+      for (const x of dimmed) x.el.classList.add('g-row-dragging');
+      const line = h('div', { class: 'g-drop-line' });
+      inner.append(line);
+      const tip = document.body.appendChild(h('div', { class: 'g-drag-tip', text: `↕ ${item.title}` }));
+      let target = null;
+      let lastY = 0;
+      let lastX = 0;
+      let highlighted = null;
+      let cancelled = false;
+      let frame = 0;
+
+      const resolve = y => {
+        if (!info.length) return null;
+        let r = info.find(x => { const rb = x.el.getBoundingClientRect(); return y >= rb.top && y < rb.bottom; });
+        if (!r) r = y < info[0].el.getBoundingClientRect().top ? info[0] : info[info.length - 1];
+        if (depth[r.kind] > depth[kind]) {
+          const ancestor = kind === 'goal' ? r.goal : r.epic;
+          r = info.find(x => x.id === ancestor);
+          if (!r) return null;
+          const bb = bounds(r);
+          return { r, pos: y < (bb.top + bb.bottom) / 2 ? 'before' : 'after', bb };
+        }
+        if (depth[r.kind] === depth[kind] - 1) return { r, pos: 'inside', bb: bounds(r) };
+        if (r.kind !== kind) return null;
+        const rb = r.el.getBoundingClientRect();
+        return { r, pos: y < (rb.top + rb.bottom) / 2 ? 'before' : 'after', bb: bounds(r) };
+      };
+      const show = () => {
+        if (highlighted) highlighted.classList.remove('g-drop-inside');
+        highlighted = null;
+        target = resolve(lastY);
+        if (!target || target.r.id === item.id) { target = null; line.style.display = 'none'; return; }
+        line.style.display = '';
+        line.style.top = px((target.pos === 'before' ? target.bb.top : target.bb.bottom) - inner.getBoundingClientRect().top - 1);
+        if (target.pos === 'inside') { highlighted = target.r.el; highlighted.classList.add('g-drop-inside'); }
+      };
+      const tick = () => {
+        const sr = scroller.getBoundingClientRect();
+        const head = inner.querySelector('.g-head').getBoundingClientRect().height;
+        const step = lastY < sr.top + head + 28 ? -14 : lastY > sr.bottom - 28 ? 14 : 0;
+        if (step) { scroller.scrollTop += step; show(); }
+        frame = requestAnimationFrame(tick);
+      };
+      const onKey = e => {
+        if (e.key !== 'Escape') return;
+        e.stopPropagation();
+        cancelled = true;
+        cleanup();
+      };
+      const cleanup = () => {
+        cancelAnimationFrame(frame);
+        document.removeEventListener('keydown', onKey, true);
+        line.remove();
+        tip.remove();
+        if (highlighted) highlighted.classList.remove('g-drop-inside');
+        for (const x of dimmed) x.el.classList.remove('g-row-dragging');
+      };
+      document.addEventListener('keydown', onKey, true);
+      frame = requestAnimationFrame(tick);
+      return {
+        move(m) {
+          if (cancelled) return;
+          lastX = m.clientX;
+          lastY = m.clientY;
+          tip.style.left = `${lastX + 14}px`;
+          tip.style.top = `${lastY + 14}px`;
+          show();
+        },
+        end(u) {
+          if (cancelled) return;
+          const t = target;
+          cleanup();
+          if (t && u.type !== 'pointercancel') o.onReorder({ id: item.id, kind }, { id: t.r.id, kind: t.r.kind }, t.pos);
+        },
+      };
+    }
+  }
+
+  function panelToggle(main, storageKey) {
+    const btn = h('button', { class: 'btn', title: 'Show or hide the side panel (Ctrl+\\)' }, 'Panel');
+    const apply = open => {
+      main.classList.toggle('no-panel', !open);
+      btn.classList.toggle('on', open);
+      try { localStorage.setItem(storageKey, open ? '1' : '0'); } catch (_) { }
+    };
+    let saved = null;
+    try { saved = localStorage.getItem(storageKey); } catch (_) { }
+    apply(saved !== '0');
+    const toggle = () => apply(main.classList.contains('no-panel'));
+    btn.addEventListener('click', toggle);
+    return { btn, toggle };
+  }
+
+  return { h, render, panelToggle, stepZoom, clampZoom, wheelZoom, watchResize, days, setLevel, levelOf, levelButtons, markLevel };
+});
+
+;
+(function () {
+  'use strict';
+  const M = window.GanttModel;
+  const V = window.GanttView;
+  const h = V.h;
+  const STATUS_LABEL = { planned: 'Planned', 'in-progress': 'In progress', done: 'Done', 'at-risk': 'At risk', todo: 'To do' };
+  const TASK_ICON = { done: '✓', 'in-progress': '◐', todo: '○' };
+
+  const plan = M.normalize(JSON.parse(document.getElementById('gantt-plan').textContent));
+  const tl = M.timeline(plan);
+  const S = { expanded: new Set(), collapsed: new Set(), selectedId: null, fit: true, px: 40 };
+
+  const app = document.getElementById('app');
+  const ganttEl = h('div', { class: 'r-gantt' });
+  const panel = h('aside', { class: 'r-panel' });
+  const levelBtns = V.levelButtons(level => { V.setLevel(plan, S, level); render(); });
+  const tool = (label, title, fn) => h('button', { class: 'btn', title, onclick: fn }, label);
+  const main = h('main', { class: 'r-main' }, ganttEl, panel);
+  const panelCtl = V.panelToggle(main, 'gantt-report-panel');
+  const fitBtn = tool('Fit', 'Stretch the sprint grid to the window width', () => { S.fit = true; renderGantt(); });
+  app.append(
+    h('header', { class: 'r-head' },
+      h('div', { class: 'r-titles' },
+        h('h1', { text: plan.title }),
+        plan.description && h('p', { class: 'r-desc' }, linkify(plan.description)),
+        h('p', { class: 'r-meta', text: [
+          `${tl.sprints[0].name} – ${tl.sprints[tl.count - 1].name}`,
+          `${plan.sprint.lengthWeeks}-week sprints`,
+          `${M.longDate(tl.start)} – ${M.longDate(tl.end - 1)}`,
+          plan.updated && `updated ${String(plan.updated).slice(0, 10)}`,
+        ].filter(Boolean).join(' · ') })),
+      h('div', { class: 'r-tools' },
+        ...levelBtns,
+        tool('−', 'Zoom out', () => zoom(-1)),
+        tool('+', 'Zoom in', () => zoom(1)),
+        fitBtn,
+        panelCtl.btn)),
+    main);
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') select(null);
+    else if ((e.ctrlKey || e.metaKey) && e.key === '\\') { e.preventDefault(); panelCtl.toggle(); }
+  });
+
+  function zoom(d) {
+    S.px = V.stepZoom(S.px, d);
+    S.fit = false;
+    renderGantt();
+  }
+
+  function select(id) {
+    const f = id && M.findItem(plan, id);
+    if (f && f.kind === 'goal') {
+      if (S.selectedId === id && S.expanded.has(id)) S.expanded.delete(id); else S.expanded.add(id);
+    }
+    if (f && f.kind === 'epic' && S.selectedId === id) {
+      if (S.collapsed.has(id)) S.collapsed.delete(id); else S.collapsed.add(id);
+    }
+    if (f && f.kind !== 'goal') S.expanded.add(f.goal.id);
+    if (f && f.kind === 'task') S.collapsed.delete(f.epic.id);
+    S.selectedId = f ? (f.kind === 'task' ? f.epic.id : id) : null;
+    try { history.replaceState(null, '', S.selectedId ? `#${encodeURIComponent(S.selectedId)}` : location.pathname + location.search); } catch (_) { /* file URLs in some browsers */ }
+    render();
+  }
+
+  function toggle(id) {
+    const f = M.findItem(plan, id);
+    const set = f && f.kind === 'epic' ? S.collapsed : S.expanded;
+    if (set.has(id)) set.delete(id); else set.add(id);
+    renderGantt();
+  }
+
+  function render() { renderGantt(); renderPanel(); }
+
+  function renderGantt() {
+    fitBtn.classList.toggle('on', S.fit);
+    V.markLevel(levelBtns, V.levelOf(plan, S));
+    S.px = V.render(ganttEl, plan, { fit: S.fit, pxPerWeek: S.px, expanded: S.expanded, collapsed: S.collapsed, selectedId: S.selectedId, onSelect: select, onToggle: toggle });
+  }
+
+  function renderPanel() {
+    const f = S.selectedId && M.findItem(plan, S.selectedId);
+    const content = !f ? overview() : f.kind === 'goal' ? goalView(f.item) : epicView(f.item, f.goal);
+    panel.replaceChildren(...content.flat(Infinity).filter(Boolean));
+    panel.scrollTop = 0;
+  }
+
+  function linkify(text) {
+    return String(text).split(/(https?:\/\/[^\s<>"')]+)/g).map((part, i) => (i % 2
+      ? h('a', { href: part, target: '_blank', rel: 'noopener noreferrer', text: part })
+      : part));
+  }
+
+  const badge = status => h('span', { class: `badge st-${status}`, text: STATUS_LABEL[status] });
+  const dates = item => { const s = M.span(item); return `${M.shortDate(s.start)} – ${M.longDate(s.end - 1)}`; };
+  function progressRow(item, color) {
+    const p = M.progress(item);
+    return h('div', { class: 'prow', vars: { '--c': color } },
+      h('div', { class: 'progress' }, h('i', { style: { width: `${Math.round(p.ratio * 100)}%` } })),
+      h('span', { text: p.total ? `${p.done}/${p.total} tasks · ${Math.round(p.ratio * 100)}%` : `${Math.round(p.ratio * 100)}%` }));
+  }
+  function jiraLink(item) {
+    const j = item.jira;
+    return j && j.url && /^https?:\/\//i.test(j.url) ? h('a', { href: j.url, target: '_blank', rel: 'noopener noreferrer', text: `${j.key} ↗` }) : null;
+  }
+  function metaLine(item) {
+    return h('div', { class: 'r-metaline' }, badge(item.status), h('span', { text: M.spanLabel(tl, item) }), h('span', { text: dates(item) }),
+      item.owner && h('span', { text: `Owner: ${item.owner}` }), jiraLink(item));
+  }
+  function nav(label, target) {
+    return h('div', { class: 'r-nav' },
+      h('button', { class: 'link', onclick: () => select(target) }, `← ${label}`),
+      h('button', { class: 'btn small icon', title: 'Close (Esc)', onclick: () => select(null) }, '✕'));
+  }
+  function taskList(tasks) {
+    if (!tasks.length) return h('p', { class: 'muted r-small', text: 'No tasks.' });
+    return h('ul', { class: 'r-tasks' }, tasks.map(t => h('li', { class: `st-${t.status}${t.status === 'done' ? ' done' : ''}` },
+      h('span', { class: 'r-ti', title: STATUS_LABEL[t.status], text: TASK_ICON[t.status] }),
+      h('div', { class: 'grow' },
+        h('span', { class: 'r-tt', text: t.title }),
+        h('span', { class: 'r-tm', text: [M.isScheduled(t) ? M.spanLabel(tl, t) : 'not scheduled', t.assignee, t.estimate].filter(Boolean).join(' · ') }),
+        jiraLink(t),
+        t.notes && h('div', { class: 'r-tn' }, linkify(t.notes))))));
+  }
+
+  function overview() {
+    const tasks = plan.goals.flatMap(g => g.epics.flatMap(e => e.tasks));
+    const epics = plan.goals.reduce((n, g) => n + g.epics.length, 0);
+    return [
+      h('h2', { text: 'Overview' }),
+      h('div', { class: 'r-stats' },
+        h('div', { class: 'r-stat' }, h('b', { text: String(plan.goals.length) }), h('span', { text: 'goals' })),
+        h('div', { class: 'r-stat' }, h('b', { text: String(epics) }), h('span', { text: 'epics' })),
+        h('div', { class: 'r-stat' }, h('b', { text: `${tasks.filter(t => t.status === 'done').length}/${tasks.length}` }), h('span', { text: 'tasks done' }))),
+      h('p', { class: 'muted r-small', text: 'Click a goal on the chart or below to see its epics and tasks.' }),
+      plan.goals.map(g => h('button', { class: 'r-card', vars: { '--c': g.color }, onclick: () => select(g.id) },
+        h('div', { class: 'r-card-top' }, h('span', { class: 'g-dot', vars: { '--c': g.color } }), h('b', { text: g.title }), badge(g.status)),
+        h('div', { class: 'muted r-small', text: `${M.spanLabel(tl, g)} · ${dates(g)} · ${g.epics.length} epic(s)` }),
+        progressRow(g, g.color))),
+    ];
+  }
+
+  function goalView(g) {
+    return [
+      nav('Overview', null),
+      h('h2', {}, h('span', { class: 'g-dot', vars: { '--c': g.color } }), g.title),
+      metaLine(g),
+      progressRow(g, g.color),
+      g.description && h('p', { class: 'r-text' }, linkify(g.description)),
+      h('h3', { text: `Epics (${g.epics.length})` }),
+      g.epics.length ? g.epics.map(e => h('div', { class: 'r-epic' },
+        h('div', { class: 'r-epic-head', onclick: () => select(e.id), title: 'Open epic' }, h('b', { text: e.title }), badge(e.status)),
+        h('div', { class: 'muted r-small' }, `${M.spanLabel(tl, e)} · ${dates(e)}${e.owner ? ` · ${e.owner}` : ''} `, jiraLink(e)),
+        progressRow(e, g.color),
+        taskList(e.tasks))) : h('p', { class: 'muted', text: 'No epics.' }),
+    ];
+  }
+
+  function epicView(e, g) {
+    return [
+      nav(g.title, g.id),
+      h('div', { class: 'e-kind-r', text: 'Epic' }),
+      h('h2', { text: e.title }),
+      metaLine(e),
+      progressRow(e, g.color),
+      e.description && h('p', { class: 'r-text' }, linkify(e.description)),
+      h('h3', { text: `Tasks (${e.tasks.filter(t => t.status === 'done').length}/${e.tasks.length})` }),
+      taskList(e.tasks),
+    ];
+  }
+
+  V.watchResize(ganttEl, () => { if (S.fit) renderGantt(); });
+  V.wheelZoom(ganttEl, factor => { S.px = V.clampZoom(S.px * factor); S.fit = false; renderGantt(); });
+
+  const initial = decodeURIComponent(location.hash.slice(1));
+  if (initial && M.findItem(plan, initial)) select(initial); else render();
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+{
+  "title": "Platform roadmap H1 2027",
+  "description": "Sample plan. Goals use sprint numbers instead of dates; the build step turns them into dates.\nDocs: https://example.com/roadmap",
+  "sprint": {
+    "start": "2027-01-04",
+    "lengthWeeks": 2,
+    "count": 12,
+    "firstNumber": 1,
+    "namePrefix": "Sprint"
+  },
+  "markers": [
+    {
+      "title": "Release 1.0",
+      "start": "2027-03-01",
+      "color": "#16a34a"
+    },
+    {
+      "title": "Spring holidays",
+      "start": "2027-05-01",
+      "end": "2027-05-09",
+      "color": "#f59e0b"
+    }
+  ],
+  "goals": [
+    {
+      "id": "g-auth",
+      "title": "Single sign-on for all tools",
+      "status": "in-progress",
+      "sprints": "1-4",
+      "owner": "Identity team",
+      "description": "Replace per-tool logins with one company sign-on.",
+      "epics": [
+        {
+          "id": "e-auth-gw",
+          "title": "Gateway login flow",
+          "status": "done",
+          "sprints": "1-2",
+          "tasks": [
+            {
+              "title": "Login and logout endpoints",
+              "status": "done",
+              "assignee": "Alex",
+              "estimate": "5d",
+              "sprints": 1
+            },
+            {
+              "title": "Session refresh",
+              "status": "done",
+              "assignee": "Alex",
+              "estimate": "3d",
+              "sprints": 2
+            }
+          ]
+        },
+        {
+          "id": "e-auth-roles",
+          "title": "Role mapping",
+          "status": "in-progress",
+          "sprints": "3-4",
+          "tasks": [
+            {
+              "title": "Map groups to roles",
+              "status": "in-progress",
+              "assignee": "Sam",
+              "sprints": "3-4"
+            },
+            {
+              "title": "Admin screen for role overrides",
+              "status": "todo",
+              "notes": "Needs a design first"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-search",
+      "title": "Search v2",
+      "status": "planned",
+      "sprints": "3-7",
+      "description": "Semantic search across all records.",
+      "epics": [
+        {
+          "id": "e-search-index",
+          "title": "Vector index",
+          "sprints": "3-5",
+          "tasks": [
+            "Pick an embedding model",
+            "Backfill job",
+            "Reindex on update"
+          ]
+        },
+        {
+          "id": "e-search-ui",
+          "title": "Search screen",
+          "sprints": "6-7",
+          "tasks": [
+            "Result list with filters",
+            "Highlighting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-obs",
+      "title": "Observability",
+      "status": "at-risk",
+      "sprints": "2-5",
+      "description": "Dashboards and alerts for every service. At risk: waiting for the monitoring budget.",
+      "epics": [
+        {
+          "id": "e-obs-logs",
+          "title": "Structured logs",
+          "status": "in-progress",
+          "sprints": "2-3",
+          "tasks": [
+            {
+              "title": "Log schema",
+              "done": true
+            },
+            "Ship logs from all services"
+          ]
+        },
+        {
+          "id": "e-obs-alerts",
+          "title": "Alerts",
+          "sprints": "4-5",
+          "tasks": [
+            "Error-rate alerts",
+            "On-call rota"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-mobile",
+      "title": "Mobile app beta",
+      "status": "planned",
+      "sprints": "7-12",
+      "epics": [
+        {
+          "id": "e-mobile-core",
+          "title": "Core screens",
+          "sprints": "7-9"
+        },
+        {
+          "id": "e-mobile-beta",
+          "title": "Beta with 50 users",
+          "sprints": "10-12"
+        }
+      ]
+    }
+  ]
+}

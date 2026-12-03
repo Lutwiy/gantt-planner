@@ -1,0 +1,18 @@
+{
+  "name": "gantt-planner",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Electron editor for sprint-based Gantt plans (goals > epics > tasks) that saves interactive HTML reports",
+  "main": "main.js",
+  "bin": {
+    "gantt": "cli.js"
+  },
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/",
+    "gantt": "node cli.js"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0"
+  }
+}
