@@ -73,7 +73,7 @@
 
 .g-body { position: relative; min-height: 120px; }
 .g-grid {
-  position: absolute; top: 0; bottom: 0; left: var(--label-w); pointer-events: none;
+  position: absolute; top: 0; bottom: 0; left: calc(var(--label-w) * var(--fs)); pointer-events: none;
   background-image: linear-gradient(to right, var(--line-week) 1px, transparent 1px);
 }
 .g-grid-sprint { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--line-sprint); }
